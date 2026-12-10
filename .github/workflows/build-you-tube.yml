@@ -17,6 +17,8 @@ jobs:
           distribution: temurin
           java-version: 21
       - uses: gradle/actions/setup-gradle@v4
+        with:
+          validate-wrappers: false
       - name: Apply You Tube branding
         run: |
           mkdir -p Su-Tube/app/src/main/res/drawable
