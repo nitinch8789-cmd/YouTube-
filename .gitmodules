@@ -1,0 +1,4 @@
+[submodule "Su-Tube"]
+	path = Su-Tube
+	url = https://github.com/Suhareb/Su-Tube.git
+	branch = main
